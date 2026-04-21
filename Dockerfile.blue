@@ -1,0 +1,4 @@
+FROM nginx:latest
+COPY app-v1/blue.html /usr/share/nginx/html/index.html
+ENTRYPOINT ["nginx", "-g", "daemon off;"]
+
